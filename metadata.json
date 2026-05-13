@@ -1,0 +1,7 @@
+{
+  "name": "Billboard Beacon",
+  "description": "India's first platform connecting advertisers with billboard and hoarding owners for seamless OOH advertising.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
